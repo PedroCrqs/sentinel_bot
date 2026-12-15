@@ -193,6 +193,14 @@ O motor Python (`intel-engine/tests/`) conta com uma suíte estruturada em `unit
 
 ---
 
+### Licença
+
+Copyright (c) 2024-2026 Pedro Cerqueira ([PedroCrqs](https://github.com/PedroCrqs)). Todos os direitos reservados (*All Rights Reserved*).
+
+Este repositório é público exclusivamente para fins de portfólio e avaliação técnica. Nenhuma licença é concedida para copiar, modificar, redistribuir ou utilizar este software sem autorização prévia por escrito. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+---
+
 ## 🇺🇸 English
 
 ### Overview
@@ -377,3 +385,11 @@ The Python intelligence engine (`intel-engine/tests/`) maintains a `unittest` su
 | **Phase 2 — Own-Inventory Priority & PM2** | `v1.7` – `v1.7.1` (Jul 2026) | 3-process PM2 split (`collector`, `engine`, `egress`), SQLite own-inventory adapter, private priority DM routing, and WhatsApp Web `_serialized` compatibility fix. |
 | **Phase 3 — EDA + Graph Re-Architecture** | `v2.0.0` (Aug – Nov 2026) | Replaced JSONL and polling with PostgreSQL + RabbitMQ + Neo4j 5.26, added 4th worker `sentinel-inventory-sync` (SHA-256), atomic egress claims, poison-message guards, 6h cleaner daemon, and Chromium/RabbitMQ resilience. |
 | **Phase 4 — NLP Precision & Matching v2 Calibration** | `v2.0.0` (Current) | `quality_score` vs. commercial bonus separation, 11 hard Cypher constraints, 7 umbrella condominium groups, Copacabana Posto 2–6 mapping, auction/out-of-area/catalog filters, and expanded 96-test suite. |
+
+---
+
+### License
+
+Copyright (c) 2024-2026 Pedro Cerqueira ([PedroCrqs](https://github.com/PedroCrqs)). All Rights Reserved.
+
+This repository is publicly visible solely for portfolio and technical evaluation purposes. No license is granted to copy, modify, redistribute, or use this software without prior written permission. See [LICENSE](LICENSE) for details.

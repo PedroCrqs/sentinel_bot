@@ -254,12 +254,14 @@ Based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### English
 
 - **Fixed**: Race condition in `engine.py` by ensuring `save_state()` is called before `export_opportunities()`. This prevents duplicate opportunities if the engine crashes.
+- **Changed**: Adopted a proprietary **All Rights Reserved** license (`LICENSE`, `readme.md`, `wpp-collector/package.json`, `wpp-egress/package.json`), restricting public visibility to portfolio and technical evaluation.
 
 ---
 
 ### Português
 
 - **Corrigido**: Condição de corrida no `engine.py` garantindo que o `save_state()` seja chamado antes do `export_opportunities()`. Isso evita duplicatas caso a engine caia durante a execução.
+- **Alterado**: Adotada licença proprietária **All Rights Reserved** (`LICENSE`, `readme.md`, `wpp-collector/package.json`, `wpp-egress/package.json`), restringindo a visibilidade pública a fins de portfólio e avaliação técnica.
 
 ## [1.6.1] - 2026-03-24
 
