@@ -72,4 +72,6 @@ Veja o [CHANGELOG](CHANGELOG.md) para o histórico completo de versões.
 
 ## 📄 Licença
 
-Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+Copyright (c) 2024-2026 Pedro Cerqueira ([PedroCrqs](https://github.com/PedroCrqs)). Todos os direitos reservados (*All Rights Reserved*).
+
+Este repositório é público exclusivamente para fins de portfólio e avaliação técnica. Nenhuma licença é concedida para copiar, modificar, redistribuir ou utilizar este software sem autorização prévia por escrito. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
